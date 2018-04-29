@@ -11,6 +11,8 @@ Please report issues in this repository, and I am happy to consider pull request
 ## Using the library
 Using the `adjust_text` function for simple plots is very easy, while for complicated plots it is quite configurable. The minimal call signature only requires a list of `matplotlib.text.Text` objects. With no other other arguments, it will move those objects to avoid overlaps between all of them, and with their original positions - this makes it super easy to quickly annotate a scatter plot without hiding the data.
 
+Note, that you should **call `adjust_text` last** after everything else has been set up, and the final axes dimensions are determined. This is because to move texts the function needs to use the dimensions of the axes, and without knowing the final size of the plots the results will be completely nonsensical, or suboptimal.
+
 ### A simple example
 ```import matplotlib.pyplot as plt # Matplotlib 2.0 shown here
 from adjustText import adjust_text
@@ -53,7 +55,5 @@ adjust_text(texts, arrowprops=dict(arrowstyle='->', color='red'))
 ![](https://github.com/Phlya/adjustText/blob/master/examples/wiki_example_after_with_arrows.png)
 
 Well, this is even better now! Looks quite good, and everything is clearly labelled.
-
-As a separate note, I have to mention that you need to call `adjust_text` the **very last**, after all plotting (especially anything that can change the axes limits) has been done. This is because to move texts the function needs to use the dimensions of the axes, and without knowing the final size of the plots the results will be completely nonsensical, or suboptimal.
 
 Please see more usage examples as a reproducible Jupyter Notebook in this repository (https://github.com/Phlya/adjustText/blob/master/examples/Examples.ipynb) together with the example data used there (https://github.com/Phlya/adjustText/tree/master/examples). If you have a nice plot showcasing `adjustText`, I would be happy to add it there if you would like that.
