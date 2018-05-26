@@ -26,7 +26,7 @@ fig, ax = plt.subplots()
 plt.plot(x, y, 'bo')
 texts = [plt.text(x[i], y[i], 'Text%s' %i, ha='center', va='center') for i in range(len(x))]
 ```
-![](https://github.com/Phlya/adjustText/blob/master/examples/wiki_example_before.png)
+![](https://github.com/Phlya/adjustText/blob/master/figures/wiki_example_before.png)
 
 Clearly, the overlap here is suboptimal, and doesn't allow to read the labels properly - and hides the location of data. Now we repeat this, but add the `adjust_text` call at the end.
 
@@ -38,7 +38,7 @@ adjust_text(texts)
 ```
 `24`
 
-![](https://github.com/Phlya/adjustText/blob/master/examples/wiki_example_after_no_arrows.png)
+![](https://github.com/Phlya/adjustText/blob/master/figures/wiki_example_after_no_arrows.png)
 
 This looks much better now with no overlaps and clearly visible points! And the `24` output that we see before the plots is returned by `adjust_text` function - it shows how many iterations it took to remove overlaps. Not generally very useful, but might be helpful for optimizing parameters if time is important - the process can be rather slow at times.
 
@@ -52,7 +52,7 @@ adjust_text(texts, arrowprops=dict(arrowstyle='->', color='red'))
 ```
 `24`
 
-![](https://github.com/Phlya/adjustText/blob/master/examples/wiki_example_after_with_arrows.png)
+![](https://github.com/Phlya/adjustText/blob/master/figures/wiki_example_after_with_arrows.png)
 
 Well, this is even better now! Looks quite good, and everything is clearly labelled.
 
