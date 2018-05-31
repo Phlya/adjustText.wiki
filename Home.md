@@ -42,7 +42,7 @@ adjust_text(texts)
 
 This looks much better now with no overlaps and clearly visible points! And the `24` output that we see before the plots is returned by `adjust_text` function - it shows how many iterations it took to remove overlaps. Not generally very useful, but might be helpful for optimizing parameters if time is important - the process can be rather slow at times.
 
-However currently in come cases it is a little unclear, which point is labelled with with annotation... For example, `Text7` and `Text20` are both next to one point, while another point nearby doesn't have a label next to it! So we need to add some arrows to point from annotations to the data points. And yes, this is not a mistake - `adjust_text` converts text objects into `matplotlib.text.Annotation` objects to have the ability to easily add arrows. We simply need to add an `arrowprops` argument to the `adjust_text` call and we will get arrows! Let's see.
+However currently in come cases it is a little unclear, which point is labelled with with annotation... For example, `Text7` and `Text20` are both next to one point, while another point nearby doesn't have a label next to it! So we need to add some arrows to point from texts to the data points. To do that `adjust_text` creates annotation objects with no text to point from each text to its original location. We simply need to add an `arrowprops` argument to the `adjust_text` call and we will get arrows! Let's see.
 
 ```
 fig, ax = plt.subplots()
