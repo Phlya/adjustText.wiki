@@ -56,4 +56,4 @@ adjust_text(texts, arrowprops=dict(arrowstyle='->', color='red'))
 
 Well, this is even better now! Looks quite good, and everything is clearly labelled.
 
-Please see more usage examples as a reproducible Jupyter Notebook in this repository (https://github.com/Phlya/adjustText/blob/master/examples/Examples.ipynb) together with the example data used there (https://github.com/Phlya/adjustText/tree/master/examples). If you have a nice plot showcasing `adjustText`, I would be happy to add it there if you would like that.
+Please see more usage examples as a reproducible Jupyter Notebook in this repository (https://github.com/Phlya/adjustText/blob/master/docs/source/Examples.ipynb) together with the example data used there (https://github.com/Phlya/adjustText/tree/master/figures). If you have a nice plot showcasing `adjustText`, I would be happy to add it there if you would like that.
